@@ -1,6 +1,8 @@
+
+***
 Welcome to the Camille wiki!
 
 
 ! Introduce the complex number in both form algebric & exponentielle z=a+ib= r*exp(i*theta) 
-"more information" : https://fr.wikipedia.org/wiki/Nombre_complexe
+"more information" : https://fr.wikipedia.org/wiki/Nombre_complexe/
 
